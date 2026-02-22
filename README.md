@@ -61,7 +61,7 @@ cargo test -- --nocapture
 ## 📊 Terminal Execution Result
 
 Below is the verification of the DNA matching engine passing the confidential similarity tests:
-
+![Terminal Screenshot](./scs.png)
 ---
 
 ## 🤝 Contribution
